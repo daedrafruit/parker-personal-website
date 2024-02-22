@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #6ff49e;
+}
+
+.rectangle {
+    width: 60%;
+    height: 70%;
+    background-color: #ffffff;
+    box-shadow: 18px 13px 0px 9px #000000;
+}
+
+.title {
+    padding: 20px;
+    color: #000000;
+    font-size: 3.5rem;
+    transform: rotate(340deg) translate(-50px, -150px);
+}
+
+.subheading {
+    transform: translate(50px, -150px);
+}
