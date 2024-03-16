@@ -36,22 +36,15 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    
-    /*background: radial-gradient(circle at 10px 10px, #000000 0px, transparent 20px);
-    */
     background-color: #060606;
     background-size: 20px;
 }
-
-
 
 .logo {
     font-family: IBM;
     color: #ffffff;
     font-size: 100px;
-    
 }
-
 
 .navigation {
     padding: 0;
@@ -62,7 +55,6 @@ body {
     margin: 0px;
     margin-top: 2vh;
     margin-bottom: 1vh;
-
 }
 
 .navigation li {
@@ -82,18 +74,14 @@ body {
 }
 
 .container {
-
     display: flex;
     flex: row;
 }
 
 .cats {
-    
     z-index: 1;
     position: absolute;
     top: 25%;
-    /*left: -180px;
-    */
     left: -5vw;
     font-family: roboto;
     font-size: 25px;
@@ -117,20 +105,17 @@ body {
 
 main { 
     display: inline;
-    grid-template-columns: repeat(2, 1fr);
     width: 50%;
 }
 
 .portrait {
     float: left;
     padding: 3px;
-    
     margin: 40px;
     margin-top: 70px;
     width: 250px; 
     height: 300px; 
     box-shadow: 0px 0px 0px 3px rgb(37, 37, 37);
-
 }
 
 .title {
@@ -139,7 +124,6 @@ main {
     color: #ffffff;
     font-size: 70px;
     height: min-content;
-
 }
 
 .bio {
@@ -167,7 +151,6 @@ main {
 }
 
 .quotes ul {
-    
     padding: 0;
     list-style:none;
 }
