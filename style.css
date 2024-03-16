@@ -20,17 +20,16 @@
     font-weight:bold;
 }
 
-* {
-    /*font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    */
-    font-family: hack, sans-serif;
-    
+@font-face {
+    font-family: roboto;
+    src: url("fonts/roboto.woff2");
 }
 
-@keyframes gradientAnimation {
-    0% { background-position: 0% 50%; }
-    100% { background-position: 100% 50%; }
+* {
+    font-family: hack, sans-serif;
+    z-index: 2;
 }
+
 body {
     margin: 0;
     display: flex;
@@ -43,14 +42,18 @@ body {
     background-size: 20px;
 }
 
+
+
 .logo {
     font-family: IBM;
     color: #ffffff;
     font-size: 100px;
+    
 }
 
+
 .navigation {
-    
+    padding: 0;
     list-style:none;
     display:inline-flex;
     color: #ffffff;
@@ -77,6 +80,28 @@ body {
     text-decoration: none;
 }
 
+.container {
+
+    display: flex;
+    flex: row;
+}
+
+.cats {
+    z-index: 1;
+    position: absolute;
+    top: 25%;
+    /*left: -180px;
+    */
+    left: -5vw;
+    font-family: roboto;
+    font-size: 25px;
+    color: #ffffff;
+}
+
+.cats.cat1 {
+    left: 63%;
+    font-size: 150px;
+}
 
 .box {
     border-radius: 5px;
