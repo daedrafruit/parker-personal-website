@@ -31,6 +31,7 @@
 }
 
 body {
+    overflow-x: hidden;
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -87,6 +88,7 @@ body {
 }
 
 .cats {
+    
     z-index: 1;
     position: absolute;
     top: 25%;
