@@ -147,6 +147,7 @@ main {
 }
 
 .quotes {
+    
     color: #9a9a9a;
     margin: 40px;
     text-align: center; 
@@ -237,6 +238,7 @@ main {
     .box {
         max-width: 97vw;
     }
+
   }
 
 /* medium screens */
@@ -257,6 +259,10 @@ main {
         margin-top: 3.5vw;
         width: 15vw;
         height: 18vw;
+    }
+    
+    .text {
+        font-size: 1vw;
     }
 
     .quotes.names {
