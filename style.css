@@ -27,7 +27,6 @@
 
 * {
     font-family: hack, sans-serif;
-    z-index: 2;
 }
 
 body {
@@ -41,24 +40,27 @@ body {
 }
 
 .logo {
+    background-color: #060606;
     font-family: IBM;
     color: #ffffff;
-    font-size: 100px;
+    font-size: clamp(12px, 100px, 4.5vw);
+
 }
+
 
 .navigation {
     padding: 0;
     list-style:none;
     display:inline-flex;
     color: #ffffff;
-    font-size: 25px;
+    font-size: min(30px, 1.4vw);
     margin: 0px;
     margin-top: 2vh;
     margin-bottom: 1vh;
 }
 
 .navigation li {
-    margin:20px;
+    margin:min(20px,  0.8vw);
     margin-bottom: 0px;
 }
 
@@ -79,17 +81,22 @@ body {
 }
 
 .cats {
-    z-index: 1;
+    z-index: -1;
     position: absolute;
-    top: 25%;
-    left: -5vw;
+    top: 16%; 
+    left: 50%; 
     font-family: roboto;
-    font-size: 25px;
+    
     color: #ffffff;
 }
 
+.cats.cat0 {
+    font-size: 25px;
+    transform: translate(-180%, -0%);
+}
+
 .cats.cat1 {
-    left: 63%;
+    transform: translate(30%, -0%);
     font-size: 150px;
 }
 
@@ -99,9 +106,8 @@ body {
     background-color: #121212;
     box-shadow: 0px 0px 0px 3px #8b8b8b;
     width: 1500px;
-    max-width: 95vw;
+    max-width: 70vw;
 }
-
 
 main { 
     display: inline;
@@ -113,6 +119,7 @@ main {
     padding: 3px;
     margin: 40px;
     margin-top: 70px;
+
     width: 250px; 
     height: 300px; 
     box-shadow: 0px 0px 0px 3px rgb(37, 37, 37);
@@ -122,28 +129,27 @@ main {
     font-family: IBM;
     padding-left: 5%;
     color: #ffffff;
-    font-size: 70px;
+    font-size: min(70px, 3vw);
+    margin-bottom: 5px;
     height: min-content;
 }
 
-.intro {
+.text {
     font-family: hack;
-    line-height: 1.3;
-    font-size: 18px;
+    font-size: min(18px, 1.4vw);
     color: #b5b5b5;
+    line-height: 1.3;
     text-align: left;
     text-indent: 5%; 
     padding: 5%;
     padding-top: 0%;
-    padding-bottom: 4%;
+    padding-bottom: 0%;
 }
 
 .quotes {
-    font-family: hack;
-    font-size: 18px;
     color: #9a9a9a;
-    margin:40px;
-    text-align:center; 
+    margin: 40px;
+    text-align: center; 
 }
 
 .quotes h2 {
@@ -169,3 +175,95 @@ main {
     min-height: 100px;
 }
 
+/* very small screens/phones */
+@media (max-width: 1000px) { 
+
+    .logo {
+        font-size: 10vw;
+        padding-top: 5vh;
+    }
+
+    .navigation {
+        font-size: 8vw;
+    }
+
+    .navigation li {
+        margin: 3vw;
+    }
+        
+    .cats {
+        display: none;
+    }
+
+    .box {
+        max-width: 97vw;
+    }
+
+    .portrait {
+        padding: 0px;
+        margin: 5vw;
+        border-radius: 50%;
+        width: 25vw;
+        height: 25vw;
+        object-fit: cover;
+    }
+
+    .title {
+        font-size: 8vw;
+    }
+
+    .text {
+        font-size: 18px;
+    }
+
+
+}
+
+/* small screens */
+@media (min-width: 1000px) and (max-width: 1400px) {
+    .logo {
+        font-size: 10vw;
+        padding-top: 5vh;
+    }
+    
+    .navigation {
+        font-size: 30px;
+    }
+
+    .cats {
+        display: none;
+    }
+
+    .box {
+        max-width: 97vw;
+    }
+  }
+
+/* medium screens */
+@media (min-width: 1400px) and (max-width: 1950px)  {
+
+    .cats.cat0 {
+        font-size: 1vw;
+        transform: translate(-187%, -0%);
+    }
+
+    .cats.cat1 {
+        font-size: 6vw;
+        transform: translate(35%, -0%);
+    }
+
+    .portrait {
+        margin: 2vw;
+        margin-top: 3.5vw;
+        width: 15vw;
+        height: 18vw;
+    }
+
+    .quotes.names {
+        margin-top: 5px;
+        margin-bottom: 40px;
+    }
+
+} 
+
+  
