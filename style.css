@@ -1,268 +1,63 @@
-:root {
-    --text-color: #cdd6f4; /* Main text color */
-    --background-color: #11111bdf; /* Background color for elements */
-    --accent-color: #7f849c; /* Accent color for borders or highlights */
-    --hover-color: #7f849c; /* Hover color for links or interactive elements */
-}
+/* fonts: https://int10h.org/oldschool-pc-fonts/ */
 
 @font-face {
-    font-family: IBM;
-    src: url(fonts/Web437_IBM_VGA_8x16.woff); 
-}
-
-@font-face {
-    font-family: hack;
-    src: url("fonts/hack/hack-regular.woff") format("woff");
-}
-
-@font-face {
-    font-family: hack;
-    src: url("fonts/hack/hack-italic.woff") format("woff");
-    font-style: italic;
-}
-
-@font-face {
-    font-family: hack;
-    src: url("fonts/hack/hack-bold.woff") format("woff");
-    font-weight: bold;
-}
-
-@font-face {
-    font-family: roboto;
-    src: url("fonts/roboto.woff2");
-}
-
-* {
-    font-family: hack, sans-serif;
-}
-
-body {
-    overflow-x: hidden;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-image: url('stars.gif');
-    background-attachment: fixed;
-    background-color: var(--background-color); /* Use the background color variable */
+  font-family: font;
+  src: url(fonts/int10h/Web437_Portfolio_6x8.woff);
 }
 
 .logo {
-    font-family: IBM;
-    color: var(--text-color);
-    font-size: clamp(12px, 100px, 4.5vw);
+  font-family: font;
+  font-weight: bold;
+  padding: 16px;
+  background-color: #11111b;
+  color: white;
+  width: 500px;
+  position: absolute;
+  left: 210px;
 }
 
 .navigation {
-    padding: 0;
-    list-style: none;
-    display: inline-flex;
-    color: var(--text-color);
-    font-size: min(30px, 1.4vw);
-    margin: 0px;
-    margin-top: 2vh;
-    margin-bottom: 1vh;
-}
-
-.navigation li {
-    margin: min(20px, 0.8vw);
-    margin-bottom: 0px;
+  font-family: font;
+  margin: 0;
+  padding: 0;
+  top: 0;
+  left: 0;
+  width: 200px;
+  position: absolute;
+  background-color: black;
+  height: 100%;
 }
 
 .navigation a {
-    font-family: IBM;
-    color: inherit;
-    text-decoration: none;
+  background-color: black;
+  height: 10px;
+  display: block;
+  border-color: white;
+  border-style: solid;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  color: white;
+  padding: 8px;
+  padding-bottom: 16px;
+  text-decoration: none;
+}
+.navigation a.active {
+  background-color: #a6e3a1;
+  color: black;
 }
 
-.navigation a:hover {
-    color: var(--hover-color); /* Use the hover color variable */
-    text-decoration: none;
+.navigation a:hover:not(.active) {
+  background-color: white;
+  color: black;
 }
 
-.cats {
-    z-index: -1;
-    position: absolute;
-    top: 16%; 
-    left: 50%; 
-    font-family: roboto;
-    color: var(--text-color);
+div.container {
+  top: 35px;
+  margin-left: 200px;
+  padding: 1px 16px;
+  height: 1000px;
+  position: absolute;
 }
 
-.cats.cat0 {
-    font-size: 25px;
-    transform: translate(-180%, -0%);
-}
 
-.cats.cat1 {
-    transform: translate(30%, -0%);
-    font-size: 150px;
-}
-
-.box {
-    width: 1500px;
-    max-width: 70vw;
-}
-
-main { 
-    display: inline;
-    width: 50%;
-}
-
-.portrait {
-    float: left;
-    padding: 3px;
-    margin: 40px;
-    margin-top: 70px;
-    width: 250px; 
-    height: 300px; 
-    box-shadow: 0px 0px 0px 3px var(--accent-color); /* Use the accent color variable */
-}
-
-.title {
-    font-family: IBM;
-    padding-left: 5%;
-    color: var(--text-color);
-    font-size: min(70px, 3vw);
-    margin-bottom: 5px;
-    height: min-content;
-}
-
-.text {
-    font-family: hack;
-    font-size: min(18px, 1.4vw);
-    color: #b5b5b5;
-    line-height: 1.3;
-    text-align: left;
-    text-indent: 5%; 
-    padding: 5%;
-    padding-top: 0%;
-    padding-bottom: 0%;
-}
-
-.intro-paragraphs {
-	border-radius: 5px;
-	box-sizing: border-box;  
-	background-color: var(--background-color); /* Use the background color variable */
-	box-shadow: 0px 0px 0px 3px var(--accent-color); /* Use the accent color variable */
-}
-
-.quotes {
-	color: #9a9a9a;
-	margin: 40px;
-	text-align: center; 
-}
-
-.quotes h2 {
-    font-family: IBM;
-}
-
-.quotes ul {
-    padding: 0;
-    list-style: none;
-}
-
-.quotes.names {
-    font-family: IBM;
-    margin-top: 5px;
-    margin-bottom: 40px;
-}
-
-.footer.inner {
-    min-height: 30px;
-}
-
-.footer.outer {
-    min-height: 100px;
-}
-
-/* very small screens/phones */
-@media (max-width: 1000px) { 
-
-    .logo {
-        font-size: 10vw;
-        padding-top: 5vh;
-    }
-
-    .navigation {
-        font-size: 8vw;
-    }
-
-    .navigation li {
-        margin: 3vw;
-    }
-        
-    .cats {
-        display: none;
-    }
-
-    .box {
-        max-width: 97vw;
-    }
-
-    .portrait {
-        padding: 0px;
-        margin: 5vw;
-        border-radius: 50%;
-        width: 25vw;
-        height: 25vw;
-        object-fit: cover;
-    }
-
-    .title {
-        font-size: 8vw;
-    }
-
-    .text {
-        font-size: 18px;
-    }
-}
-
-/* small screens */
-@media (min-width: 1000px) and (max-width: 1400px) {
-    .logo {
-        font-size: 10vw;
-        padding-top: 5vh;
-    }
-    
-    .navigation {
-        font-size: 30px;
-    }
-
-    .cats {
-        display: none;
-    }
-
-    .box {
-        max-width: 97vw;
-    }
-}
-
-/* medium screens */
-@media (min-width: 1400px) and (max-width: 1950px)  {
-
-    .cats.cat0 {
-        font-size: 1vw;
-        transform: translate(-187%, -0%);
-    }
-
-    .cats.cat1 {
-        font-size: 6vw;
-        transform: translate(35%, -0%);
-    }
-
-    .portrait {
-        margin: 2vw;
-        margin-top: 3.5vw;
-        width: 15vw;
-        height: 18vw;
-    }
-    
-    .text {
-        font-size: 1vw;
-    }
-
-    .quotes.names {
-        margin-top: 5px;
-        margin-bottom: 40px;
-    }
-}
